@@ -1,4 +1,3 @@
-# DalinnRey-
 # Hey, I'm DalinnRey! 👋
 
 Just a student trying to figure out how to code.
