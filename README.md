@@ -25,3 +25,4 @@ Just a student trying to figure out how to code.
 
 ### 🐍 Watch out, the snake is hungry!
 
+![Snake animation](https://raw.githubusercontent.com/DalinnRey/DalinnRey/output/github-contribution-grid-snake-dark.svg)
